@@ -1,0 +1,10 @@
+; Configuration de connexion du site ColiBox à PostgreSQL.
+; Copier ce fichier sous le nom colibox.ini, dans le dossier colibox_web,
+; et y mettre vos propres identifiants.
+; colibox.ini contient un mot de passe : il ne doit pas être rendu avec le projet.
+
+hote = localhost
+port = 5432
+base = colibox
+utilisateur = postgres
+mot_de_passe = "VOTRE_MOT_DE_PASSE"

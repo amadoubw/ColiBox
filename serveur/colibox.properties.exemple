@@ -1,0 +1,11 @@
+# Configuration de connexion du serveur ColiBox.
+#
+# Copier ce fichier sous le nom colibox.properties, a cote de
+# ServeurColiBox.class, et y mettre vos propres identifiants.
+#
+# colibox.properties contient un mot de passe : il ne doit pas etre
+# rendu avec le projet ni envoye sur un depot Git.
+
+bdd.url=jdbc:postgresql://localhost:5432/colibox
+bdd.utilisateur=postgres
+bdd.motdepasse=VOTRE_MOT_DE_PASSE

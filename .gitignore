@@ -1,0 +1,5 @@
+colibox.properties
+colibox.ini
+*.class
+*.jar
+__pycache__/
